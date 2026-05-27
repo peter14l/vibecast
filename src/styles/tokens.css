@@ -1,0 +1,38 @@
+/* src/styles/tokens.css */
+
+:root {
+  /* Color Palette - HSL based */
+  --bg-primary: hsl(240 10% 3.9%);      /* Dark Charcoal/Black */
+  --bg-secondary: hsl(240 10% 6%);      /* Flat secondary background */
+  --bg-tertiary: hsl(240 10% 9%);       /* Highlight cards / headers */
+  
+  --border-color: hsl(240 6% 15%);      /* Crisp dark borders */
+  --border-focus: hsl(142 76% 45%);     /* Alert/Focus neon green */
+  
+  --text-primary: hsl(0 0% 98%);        /* Pure Off-White */
+  --text-muted: hsl(240 5% 65%);        /* Muted paragraph slate */
+  --text-dim: hsl(240 5% 45%);          /* Dim label gray */
+  
+  --accent-green: hsl(142 76% 36%);     /* Vibe Green */
+  --accent-cyan: hsl(180 76% 45%);      /* Dev Cyan */
+  
+  --gradient-primary: linear-gradient(135deg, var(--accent-green) 0%, var(--accent-cyan) 100%);
+  --gradient-text: linear-gradient(135deg, hsl(0 0% 100%) 0%, hsl(240 5% 70%) 100%);
+
+  /* Typography Scales */
+  --font-header: 'Outfit', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  
+  /* Layout Spacing */
+  --space-xs: 0.5rem;
+  --space-sm: 0.75rem;
+  --space-md: 1.25rem;
+  --space-lg: 2.25rem;
+  --space-xl: 4.5rem;
+  
+  /* Borders */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+}
