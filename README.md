@@ -1,16 +1,62 @@
-# React + Vite
+# VibeCast 🎙️✨
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+VibeCast is a modern developer tool that automatically drafts engaging, platform-tailored social media updates (such as Twitter/X or LinkedIn posts) from your git commits and developer "vibes." 
 
-Currently, two official plugins are available:
+Through the VibeCast Developer Console, you can review, live-edit, and approve generated drafts to share your building journey seamlessly with your audience.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Automatic Draft Generation:** Connects git commits and manual developer vibes to write tailored updates.
+- **Developer Draft Console:** A sleek, interactive web interface to view, edit, and publish queued posts.
+- **Status Filtering:** Keep track of your draft pipeline under three main states: *Queued Drafts*, *Published*, and *Failed*.
+- **Vibe Integration:** Provide context to the AI (e.g., "excited about performance gains" or "frustrated but got it working") to dictate the tone of your posts.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Tech Stack
+
+- **Frontend:** React (v19) powered by Vite
+- **Styling:** Custom Vanilla CSS for rich, responsive, and lightweight layout
+- **Development Tooling:** ESLint, npm packages
+
+---
+
+## Getting Started
+
+### 1. Installation
+
+Clone this repository and install the dependencies:
+
+```bash
+git clone https://github.com/peter14l/vibecast.git
+cd vibecast
+npm install
+```
+
+### 2. Run the Development Server
+
+Start the local Vite development server:
+
+```bash
+npm run dev
+```
+
+Open your browser and navigate to the local address displayed (typically `http://localhost:5173`).
+
+### 3. Setup API Server and Key
+
+1. Go to the **Settings** view in the application.
+2. Enter your VibeCast API Key to connect your account.
+3. Configure the local server URL (defaults to `http://localhost:3000` where the VibeCast daemon/server runs).
+
+---
+
+## Architecture & Code Structure
+
+- [src/App.jsx](file:///C:/Users/peter/vibecast/src/App.jsx): Main layout router handling view state (`landing`, `dashboard`, `settings`).
+- [src/layouts/Dashboard.jsx](file:///C:/Users/peter/vibecast/src/layouts/Dashboard.jsx): The Developer Draft Console UI, handling fetch request to the server, draft editing, and approval submissions.
+- [src/layouts/FeatureGrid.jsx](file:///C:/Users/peter/vibecast/src/layouts/FeatureGrid.jsx): Landing page features highlight.
+- [src/layouts/PricingTable.jsx](file:///C:/Users/peter/vibecast/src/layouts/PricingTable.jsx): Subscription and tier options.
+- [src/styles/](file:///C:/Users/peter/vibecast/src/styles/): Contains CSS files styling the main layout, landing page, console, and utility tokens.
