@@ -75,7 +75,7 @@ function handleInit() {
     const postCommitPath = path.join(hooksDir, 'post-commit');
     // For Git on Windows, post-commit must be executable via bash (which is bundled with Git)
     // We write a POSIX shell script calling 'npx vibecast trigger --silent'
-    const hookContent = `#!/bin/sh\n# VibeCast Git Hook\nnpx vibecast trigger --silent\n`;
+    const hookContent = `#!/bin/sh\n# VibeCast Git Hook\nnpx @peter14l/vibecast trigger --silent\n`;
     
     fs.writeFileSync(postCommitPath, hookContent, { mode: 0o755, encoding: 'utf8' });
     console.log('\x1b[32m✔ Registered Git post-commit hook successfully.\x1b[0m');
@@ -141,7 +141,7 @@ if (command === 'init') {
   console.log(`
 \x1b[35m=== VibeCast CLI ===\x1b[0m
 Usage:
-  npx vibecast init        - Set up config file & git hooks
-  npx vibecast trigger     - Get last commit details & draft a post
+  npx @peter14l/vibecast init        - Set up config file & git hooks
+  npx @peter14l/vibecast trigger     - Get last commit details & draft a post
   `);
 }
